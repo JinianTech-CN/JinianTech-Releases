@@ -1,0 +1,55 @@
+{
+  "schema": "jinian.public-links.v1",
+  "edition": "202612180028live",
+  "copy": "global",
+  "entries": [
+    {
+      "id": "28",
+      "title": "NVIDIA 控制面板",
+      "name": "NVIDIA Control Panel",
+      "category": "显卡设置",
+      "notice": "可在 Microsoft Store 查看系统要求并安装控制面板。",
+      "links": {
+        "cn": "https://4275.com/i1clbr",
+        "global": "https://github.com/JinianTech-CN/JinianTech-Releases/blob/main/Downloads.md#nvidia"
+      },
+      "publisherPage": "https://apps.microsoft.com/detail/9nf8h0h7wmlt",
+      "cnSnapshot": {
+        "bytes": 5876587,
+        "sha256": "dd9ca6be34a6f9d90d8eb85ff39c4292f14df32dd7f6e032fec0c8de76b98eeb"
+      }
+    },
+    {
+      "id": "34",
+      "title": "Geek 卸载工具",
+      "name": "Geek Uninstaller",
+      "category": "程序卸载",
+      "notice": "免费版仅限个人使用。商业使用请查看厂商的许可条款。",
+      "links": {
+        "cn": "https://4275.com/0utops",
+        "global": "https://github.com/JinianTech-CN/JinianTech-Releases/blob/main/Downloads.md#geek"
+      },
+      "publisherPage": "https://geekuninstaller.com/download",
+      "cnSnapshot": {
+        "bytes": 11966888,
+        "sha256": "0072b563000d8a0c58f3ed21911fecd1244f357a04c3bd7ff4a83115f98ae807"
+      }
+    },
+    {
+      "id": "42",
+      "title": "Wise 注册表清理",
+      "name": "Wise Registry Cleaner",
+      "category": "注册表维护",
+      "notice": "建议先创建系统还原点，并逐项确认要清理的内容。",
+      "links": {
+        "cn": "https://4275.com/zt4pr0",
+        "global": "https://github.com/JinianTech-CN/JinianTech-Releases/blob/main/Downloads.md#wise"
+      },
+      "publisherPage": "https://www.wisecleaner.com/wise-registry-cleaner.html",
+      "cnSnapshot": {
+        "bytes": 11250800,
+        "sha256": "d2b36e6a5314ca79e45f5451f990bfb1faa7d4cb6b11249c6cf884c821c686cc"
+      }
+    }
+  ]
+}
